@@ -2,44 +2,44 @@
   "id": "cameroon-business-climate",
   "type": "club-session",
   "title": {
-    "fr": "Observatoire WBES Cameroun",
+    "fr": "Climat des affaires au Cameroun en 2024",
     "en": "Cameroon WBES Observatory"
   },
   "summary": {
-    "fr": "Lire une enquête auprès des établissements du Cameroun, de l'échantillon à la population cible.",
+    "fr": "Indicateurs pondérés sur les établissements du secteur privé formel, à partir de l'enquête de la Banque mondiale.",
     "en": "Reading a Cameroon enterprise survey, from the sample to the target population."
   },
   "description": {
     "fr": [
-      "Que dit l'enquête de la Banque mondiale auprès des établissements (WBES) sur le climat des affaires au Cameroun en 2024 ? L'observatoire explique comment passer de l'échantillon à la population cible à l'aide des poids de sondage.",
-      "Les résultats portent sur les établissements du secteur privé formel couverts par l'enquête, et non sur toutes les entreprises du pays. Aucune microdonnée n'est publiée."
+      "Cet observatoire présente les résultats de l'enquête de la Banque mondiale auprès des établissements (WBES) menée au Cameroun en 2024. Les estimations portent sur les établissements du secteur privé formel couverts par l'enquête et tiennent compte des poids de sondage.",
+      "Pour chaque indicateur, l'interface distingue le résultat observé dans l'échantillon de l'estimation pour la population cible."
     ],
     "en": [
       "What does the World Bank Enterprise Survey (WBES) say about the business climate in Cameroon in 2024? The observatory explains how to move from the sample to the target population using survey weights.",
       "Results refer to formal private sector establishments covered by the survey, not to every firm in the country. No microdata are published."
     ]
   },
-  "methods": [
-    "Survey weighting",
-    "Estimation of proportions"
-  ],
-  "tools": [
-    "R",
-    "React"
-  ],
+  "features": {
+    "fr": [
+      "Profil et structure des établissements",
+      "Infrastructures et accès aux services",
+      "Financement et accès au crédit",
+      "Recherche par variable",
+      "Carte des quatre zones de sondage",
+      "Méthodologie des estimations"
+    ]
+  },
+  "methods": ["Survey weighting", "Estimation of proportions"],
+  "tools": ["R", "React"],
   "date": "2026",
-  "authors": [
-    "YOUMBI BILLONG Joël"
-  ],
+  "authors": ["YOUMBI BILLONG Joël"],
   "role": {
     "fr": "Auteur unique.",
     "en": "Sole author."
   },
   "languages": {
     "report": [],
-    "app": [
-      "fr"
-    ]
+    "app": ["fr"]
   },
   "links": {
     "repo": "https://github.com/youms77/cameroon-business-climate",
